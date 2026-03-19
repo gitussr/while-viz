@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0700"/>
+  <rect x="1" y="1" width="510" height="510" fill="none" stroke="#ff8c00" stroke-width="2" opacity="0.3"/>
+  <line x1="0" y1="128" x2="512" y2="128" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <line x1="0" y1="256" x2="512" y2="256" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <line x1="0" y1="384" x2="512" y2="384" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <line x1="128" y1="0" x2="128" y2="512" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <line x1="256" y1="0" x2="256" y2="512" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <line x1="384" y1="0" x2="384" y2="512" stroke="#ff8c00" stroke-width="0.5" opacity="0.1"/>
+  <!-- Loop arrows -->
+  <path d="M 256 130 A 110 110 0 1 1 150 310" fill="none" stroke="#ff8c00" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+  <polygon points="140,340 170,298 112,296" fill="#ff8c00" opacity="0.9"/>
+  <!-- W label -->
+  <text x="256" y="245" text-anchor="middle" font-family="monospace" font-size="58" font-weight="bold" fill="#00ff88">W</text>
+  <text x="256" y="430" text-anchor="middle" font-family="monospace" font-size="28" fill="#ff8c00" opacity="0.7" letter-spacing="6">WHILE VIZ</text>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "name": "WHILE // Visualizer",
+  "short_name": "WHILE VIZ",
+  "description": "Interactive while loop visualizer for beginners",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0700",
+  "theme_color": "#0a0700",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "developer tools"],
+  "lang": "en"
+}
